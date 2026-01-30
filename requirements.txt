@@ -1,0 +1,25 @@
+# ROCKED - Penetration Testing Assistant
+# Core dependencies
+
+# GUI
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# HTTP/Networking
+requests>=2.31.0
+
+# Standard library dependencies (no install needed):
+# - socket
+# - threading
+# - concurrent.futures
+# - re
+# - queue
+# - json
+# - hashlib
+# - time
+# - webbrowser
+
+# Optional (for enhanced functionality)
+# beautifulsoup4>=4.12.0  # For HTML parsing
+# lxml>=4.9.0             # For faster HTML parsing
+# dnspython>=2.4.0        # For DNS enumeration
